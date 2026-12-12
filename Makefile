@@ -1,0 +1,20 @@
+CXX		= g++
+CXXFLAGS	= -std=c++11 -O2 -Wall
+
+# Every target without numeric prefix
+TARGETS	= playlist distinct_numbers collecting_numbers
+
+# Generate a rule for each target
+define TARGET_RULE
+$(1):	$$(wildcard *_$(1).cpp)
+	$$(CXX) $$(CXXFLAGS) $$< -o $$@
+endef
+
+# Generate targets
+$(foreach t,$(TARGETS),$(eval $(call TARGET_RULE,$(t))))
+
+.PHONY: all clean
+all: $(TARGETS)
+
+clean:
+	rm -f $(TARGETS)
