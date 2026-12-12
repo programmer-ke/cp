@@ -17,4 +17,4 @@ $(foreach t,$(TARGETS),$(eval $(call TARGET_RULE,$(t))))
 all: $(TARGETS)
 
 clean:
-	rm -f $(TARGETS)
+	rm -f $(TARGETS) test_input.txt
