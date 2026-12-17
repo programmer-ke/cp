@@ -2,7 +2,7 @@ CXX		= g++
 CXXFLAGS	= -std=c++11 -O2 -Wall
 
 # Every target without numeric prefix
-TARGETS	= playlist distinct_numbers collecting_numbers
+TARGETS	= playlist distinct_numbers collecting_numbers maximum_subarray_sum
 
 # Generate a rule for each target
 define TARGET_RULE
