@@ -1,9 +1,9 @@
 /*
   - naive solution is to compare each possible pair: O(n^{2}) time complexity
-  - current approach:
+  - current approach: O(nlogn) time, O(n) space
     - sort the pairs of array values and original indexes
     - use two pointers from opposite ends to find target pair
-  - alternative approach:
+  - alternative approach: O(n) time, O(n) space
     - use a hashmap to traverse array, mapping array item to index.
     - for each item, check if complement exists in map
 */
