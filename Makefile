@@ -6,7 +6,7 @@ TARGETS	= playlist distinct_numbers collecting_numbers \
 	maximum_subarray_sum static_range_sum_queries \
 	sum_of_two_values subarray_sums_i apartments \
 	ferris_wheel sliding_window_sum sliding_window_minimum \
-	sliding_window_distinct_values
+	sliding_window_distinct_values sliding_window_median
 
 # Generate a rule for each target
 define TARGET_RULE
